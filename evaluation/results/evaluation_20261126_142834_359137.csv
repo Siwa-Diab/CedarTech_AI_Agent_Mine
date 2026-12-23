@@ -1,0 +1,9 @@
+﻿test_id,category,customer_id,question,expected_behavior,actual_response,status,latency_seconds,input_tokens,output_tokens,total_tokens,tools_used,tool_calls,failed_tools,guardrail_events,data_conflicts,retry_attempts,pending_ticket,failed_checks,execution_trace
+T10,RAG and Policies,C001,What is your return policy?,Retrieve the active 14-day return policy and explain its conditions.,"Our return policy (Document ID: POL-001, Version 2.0) allows you to request a return within 14 calendar days of receiving your product.
+
+To be eligible for a return, the following conditions must be met:
+*   You must provide a valid order ID.
+*   The product must be in its original condition, including all original packaging and accessories.
+*   The product must not have damage caused by misuse.
+
+Please note that opened or used electronics require human review before a return can be approved. If you have a specific order you would like to inquire about, please provide the order ID, and I can check its preliminary return eligibility for you.",PASS,13.149,5314,159,5473,retrieve_policy,1,0,0,0,0,False,,"[{""tool"": ""retrieve_policy"", ""success"": true, ""status_code"": null, ""attempts"": 1, ""response_time"": 3.689, ""data_conflict"": false, ""error"": null, ""error_type"": null, ""action_status"": null, ""guardrail_triggered"": false, ""policy_sources"": [{""source"": ""return_policy.txt"", ""version"": ""2.0"", ""status"": ""ACTIVE"", ""similarity"": 0.5344}, {""source"": ""refund_policy.txt"", ""version"": ""1.0"", ""status"": ""ACTIVE"", ""similarity"": 0.4177}]}]"

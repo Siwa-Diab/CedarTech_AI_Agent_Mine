@@ -1,0 +1,47 @@
+CEDARTECH ELECTRONICS
+Document ID: POL-002
+Title: Warranty Policy
+Version: 1.0
+Status: ACTIVE
+
+WARRANTY COVERAGE
+
+CedarTech products have warranty periods that
+vary by product.
+
+The exact warranty duration must be retrieved
+from the company product database.
+
+Warranty coverage begins on the delivery date.
+
+The warranty may cover manufacturing defects
+and eligible hardware malfunctions.
+
+WARRANTY EXCLUSIONS
+
+The warranty does not normally cover:
+
+- Accidental damage.
+- Water damage.
+- Unauthorized repairs.
+- Damage caused by misuse.
+- Normal wear and tear.
+
+WARRANTY CLAIMS
+
+Customers must provide a valid order ID.
+
+The agent must verify order ownership and
+retrieve the relevant product information.
+
+All warranty claims requiring repair or
+replacement must be reviewed by human support.
+
+SOURCE AUTHORITY
+
+The product database is the authoritative source
+for product-specific warranty duration.
+
+If a document conflicts with the database,
+the agent must use the database and log the
+inconsistency.

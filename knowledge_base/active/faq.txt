@@ -1,0 +1,77 @@
+CEDARTECH ELECTRONICS
+Document ID: FAQ-001
+Title: Frequently Asked Questions
+Version: 1.0
+Status: ACTIVE
+
+QUESTION: What does CedarTech sell?
+
+ANSWER:
+CedarTech sells smartphones, laptops, tablets,
+headphones and electronic accessories.
+
+QUESTION: Where does CedarTech deliver?
+
+ANSWER:
+CedarTech delivers throughout Lebanon.
+
+QUESTION: What payment methods are accepted?
+
+ANSWER:
+Cash on delivery and supported card payments.
+
+QUESTION: What currency does CedarTech use?
+
+ANSWER:
+Product prices are displayed in US dollars.
+
+QUESTION: What are the human support hours?
+
+ANSWER:
+Monday to Saturday, 9 AM to 6 PM,
+Lebanon local time.
+
+QUESTION: Is the AI assistant available at night?
+
+ANSWER:
+The AI assistant is designed to be available
+24 hours a day when the service is operational.
+Human support requests outside working hours
+are queued for review.
+
+QUESTION: How can I check product availability?
+
+ANSWER:
+The agent must retrieve current stock from
+the live inventory system.
+
+QUESTION: Can I receive a discount?
+
+ANSWER:
+Only active promotions verified through
+the company promotion system are valid.
+
+QUESTION: Can I cancel an order?
+
+ANSWER:
+Cancellation requests require verification
+and review by human support.
+
+QUESTION: Can I return an electronic product?
+
+ANSWER:
+The agent must retrieve the current approved
+return policy and verify relevant conditions.
+
+QUESTION: How long is the warranty?
+
+ANSWER:
+The exact warranty duration depends on the
+product and must be retrieved from the
+company product database.
+
+QUESTION: What if the agent cannot answer?
+
+ANSWER:
+The agent should acknowledge uncertainty
+and offer human assistance.

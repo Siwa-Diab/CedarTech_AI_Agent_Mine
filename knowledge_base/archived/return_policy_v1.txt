@@ -1,0 +1,20 @@
+CEDARTECH ELECTRONICS
+Document ID: POL-001
+Title: Return Policy
+Version: 1.0
+Status: ARCHIVED
+
+WARNING:
+This document is obsolete and must not be used
+for current customer decisions.
+
+OLD RETURN PERIOD
+
+Customers could previously request a return
+within 30 calendar days of receiving a product.
+
+This policy has been replaced by version 2.0,
+which defines a 14-day standard return period.
+
+This archived document is retained only for
+version history and regression testing.

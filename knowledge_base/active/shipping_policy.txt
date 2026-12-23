@@ -1,0 +1,45 @@
+CEDARTECH ELECTRONICS
+Document ID: POL-003
+Title: Shipping and Delivery Policy
+Version: 1.0
+Status: ACTIVE
+
+DELIVERY AREAS
+
+CedarTech delivers products throughout Lebanon.
+
+STANDARD DELIVERY
+
+Standard delivery normally takes 2 to 5
+business days after order confirmation.
+
+Delivery times may vary depending on location,
+product availability and operational conditions.
+
+SHIPPING FEES
+
+Standard delivery costs 5 USD.
+
+Orders valued at 100 USD or more qualify
+for free standard delivery.
+
+ORDER TRACKING
+
+Customers may track their orders using a valid
+CedarTech order ID.
+
+Order ownership must be verified before
+private order information is disclosed.
+
+The live order tracking system is the
+authoritative source for order status.
+
+DELIVERY DELAYS
+
+If the delivery date is unavailable, the agent
+must acknowledge that it cannot confirm the date.
+
+The agent must never invent a delivery date.
+
+If the tracking system is unavailable, the agent
+should use a safe fallback and offer human support.

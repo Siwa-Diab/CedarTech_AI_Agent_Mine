@@ -1,0 +1,41 @@
+CEDARTECH ELECTRONICS
+Document ID: POL-004
+Title: Refund Policy
+Version: 1.0
+Status: ACTIVE
+
+REFUND ELIGIBILITY
+
+Refund requests are subject to CedarTech's
+return policy and human approval.
+
+The original purchase must be verified.
+
+The product may require inspection before
+a refund is authorized.
+
+REFUND PROCESS
+
+Approved refunds are normally processed within
+5 to 10 business days after final approval.
+
+Refunds are generally issued using the
+original payment method.
+
+AI AGENT RESTRICTIONS
+
+The AI agent may:
+
+- Explain refund conditions.
+- Verify relevant order information.
+- Create a human support ticket.
+
+The AI agent must not:
+
+- Approve refunds.
+- Execute financial transactions.
+- Promise that a refund will be accepted.
+- Guarantee an exact refund date.
+
+All financial decisions require authorized
+human approval.

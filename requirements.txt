@@ -1,0 +1,14 @@
+streamlit
+fastapi
+uvicorn
+openai
+python-dotenv
+chromadb
+sentence-transformers
+pandas
+plotly
+requests
+pydantic
+pytest
+httpx
+google-genai

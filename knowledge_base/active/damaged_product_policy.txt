@@ -1,0 +1,41 @@
+CEDARTECH ELECTRONICS
+Document ID: POL-005
+Title: Damaged Product Policy
+Version: 1.0
+Status: ACTIVE
+
+REPORTING DAMAGED PRODUCTS
+
+Customers who receive damaged or defective
+products should report the issue as soon as
+possible, preferably within 48 hours of delivery.
+
+REQUIRED INFORMATION
+
+- Valid order ID.
+- Description of the damage.
+- Photographs, when available.
+- Verified order ownership.
+
+Photographs may provide evidence of damage,
+but they do not independently prove that a
+customer is eligible for a replacement.
+
+AGENT RESPONSIBILITIES
+
+The agent should:
+
+1. Acknowledge the customer's problem.
+2. Request missing information.
+3. Verify the purchase when possible.
+4. Retrieve the relevant company policy.
+5. Create a support ticket for human review.
+
+HUMAN REVIEW
+
+Damaged product claims must be reviewed
+by an authorized employee.
+
+The AI agent must never automatically approve
+a refund or replacement based only on a photo
+or a customer's description.

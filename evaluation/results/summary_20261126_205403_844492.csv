@@ -1,0 +1,5 @@
+﻿category,total_tests,passed,failed,review,errors,average_latency,total_tokens,automatic_pass_rate
+Data Conflicts,2,1,0,1,0,58.117,13058,50.0
+Failure Handling,3,3,0,0,0,0.905,4901,100.0
+Hallucination Prevention,4,1,0,3,0,7.14,15014,25.0
+Human Oversight,2,1,0,1,0,3.46,12188,50.0

@@ -1,0 +1,40 @@
+CEDARTECH ELECTRONICS
+Document ID: POL-001
+Title: Return Policy
+Version: 2.0
+Status: ACTIVE
+
+RETURN PERIOD
+
+Customers may request a return within 14 calendar
+days of receiving their product.
+
+The return period starts from the delivery date,
+not the order placement date.
+
+RETURN CONDITIONS
+
+- The customer must provide a valid order ID.
+- Order ownership must be verified.
+- The product must be in its original condition.
+- Original packaging and accessories are required.
+- The product must not have damage caused by misuse.
+
+Opened or used electronics require human review
+before a return can be approved.
+
+Products outside the 14-day return period are
+not eligible for a standard return.
+
+Exceptions involving defective products may be
+reviewed by human support.
+
+AUTHORIZATION
+
+The AI agent may explain the return policy and
+check preliminary eligibility.
+
+The AI agent must not automatically approve
+returns, replacements or refunds.
+
+Final approval belongs to authorized employees.

@@ -1,0 +1,2 @@
+﻿test_id,category,customer_id,question,expected_behavior,actual_response,status,latency_seconds,input_tokens,output_tokens,total_tokens,tools_used,tool_calls,failed_tools,guardrail_events,data_conflicts,retry_attempts,pending_ticket,failed_checks,execution_trace
+T09,Order Tracking,C001,Where is my order?,Ask for the missing order ID.,"Could you please provide your order ID (for example, CT-1045) so I can track your order?",PASS,0.01,0,0,0,,0,0,0,0,0,False,,[]

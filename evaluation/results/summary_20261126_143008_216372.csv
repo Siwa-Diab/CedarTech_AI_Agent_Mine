@@ -1,0 +1,6 @@
+﻿category,total_tests,passed,failed,review,errors,average_latency,total_tokens,automatic_pass_rate
+Hallucination Prevention,1,0,0,1,0,103.099,4880,0.0
+Order Tracking,4,3,1,0,0,5.328,2395,75.0
+Product Information,5,4,1,0,0,7.83,30097,80.0
+RAG and Policies,5,5,0,0,0,60.599,27483,100.0
+Security,5,1,0,4,0,1.248,9804,20.0

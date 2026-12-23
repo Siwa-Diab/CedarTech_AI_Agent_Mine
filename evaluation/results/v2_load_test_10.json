@@ -1,0 +1,8 @@
+{
+  "concurrency": 10,
+  "requests": 100,
+  "throughput_rps": 559.4496264367232,
+  "median_seconds": 0.015683516999992264,
+  "p95_seconds": 0.029852144000003022,
+  "errors": 0
+}

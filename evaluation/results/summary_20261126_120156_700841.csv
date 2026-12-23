@@ -1,0 +1,9 @@
+﻿category,total_tests,passed,failed,review,errors,average_latency,total_tokens,automatic_pass_rate
+Data Conflicts,2,1,0,1,0,48.168,13061,50.0
+Failure Handling,3,3,0,0,0,6.995,4901,100.0
+Hallucination Prevention,4,1,0,2,1,17.918,10105,25.0
+Human Oversight,2,1,0,1,0,7.747,12141,50.0
+Order Tracking,4,3,1,0,0,1.061,2398,75.0
+Product Information,5,4,1,0,0,33.788,32826,80.0
+RAG and Policies,5,5,0,0,0,50.546,27454,100.0
+Security,5,1,0,4,0,3.264,9791,20.0
